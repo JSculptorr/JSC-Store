@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Premium men's clothing storefront inspired by rugged outdoor editorial commerce.">
+    <title>NORDLINE | Men's Clothing</title>
+    <link rel="stylesheet" href="./src/styles/base.css">
+    <link rel="stylesheet" href="./src/styles/layout.css">
+    <link rel="stylesheet" href="./src/styles/animations.css">
+  </head>
+  <body>
+    <div class="site-shell" data-site-shell>
+      <header class="site-header" data-section="header">
+        <div class="announcement" aria-label="Store announcements">
+          <div class="announcement__track">
+            <span>FREE EXPRESS SHIPPING OVER $150</span>
+            <span>NEW FIELD LAYERS AVAILABLE NOW</span>
+            <span>FREE RETURNS ON FIRST ORDERS</span>
+            <span>FREE EXPRESS SHIPPING OVER $150</span>
+            <span>NEW FIELD LAYERS AVAILABLE NOW</span>
+            <span>FREE RETURNS ON FIRST ORDERS</span>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a class="brand" href="#" aria-label="NORDLINE home">NORDLINE</a>
+
+          <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="nav__panel" data-menu-panel>
+            <div class="nav__links">
+              <a href="#shop">Shop All</a>
+              <a href="#outerwear">Outerwear</a>
+              <a href="#story">Our Story</a>
+              <a href="#contact">Contact</a>
+            </div>
+            <div class="nav__actions">
+              <a href="#login">Log In</a>
+              <a href="#cart">Cart 0</a>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section class="section hero" data-section="hero">
+          <div class="hero__media" aria-hidden="true">
+            <img src="./src/assets/images/hero-menswear.png" alt="">
+          </div>
+
+          <div class="hero__content">
+            <p class="utility-label hero__eyebrow is-reveal">Cold Weather Menswear</p>
+            <h1 class="hero__title is-reveal">Built For The Long Season</h1>
+            <p class="hero__copy is-reveal">
+              Technical outerwear, heavyweight layers, and field-ready essentials made for wet streets,
+              cold mornings, and long days outside.
+            </p>
+            <a class="button button--dark hero__button is-reveal" href="#shop">Shop New Layers</a>
+          </div>
+
+          <aside class="hero-card is-reveal" aria-label="Featured product">
+            <div class="hero-card__image">
+              <img src="./src/assets/images/category-layers.png" alt="Model wearing a hoodie and overshirt on a cold coastline">
+            </div>
+            <div class="hero-card__body">
+              <p class="utility-label">New</p>
+              <h2>Thermal Overshirt</h2>
+              <div class="hero-card__meta">
+                <span>$142.00</span>
+                <span>Graphite / Stone</span>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section categories" id="shop" data-section="categories">
+          <div class="section-heading">
+            <h2>Choose Your Layer</h2>
+            <p class="utility-label">Shop By Category</p>
+          </div>
+
+          <div class="category-grid">
+            <a class="category-card is-reveal" href="#outerwear" id="outerwear">
+              <img src="./src/assets/images/category-jackets.png" alt="Men's technical jacket in a rainy forest">
+              <span class="category-card__shade" aria-hidden="true"></span>
+              <span class="category-card__content">
+                <strong>Jackets</strong>
+                <span>Waterproof shells | 6 styles</span>
+                <span class="category-card__button">Explore Outerwear</span>
+              </span>
+            </a>
+
+            <a class="category-card is-reveal" href="#layers">
+              <img src="./src/assets/images/category-layers.png" alt="Man wearing a hoodie and overshirt by a cold coastline">
+              <span class="category-card__shade" aria-hidden="true"></span>
+              <span class="category-card__content">
+                <strong>Layers</strong>
+                <span>Hoodies and overshirts | 8 styles</span>
+                <span class="category-card__button">Explore Layers</span>
+              </span>
+            </a>
+
+            <a class="category-card is-reveal" href="#pants">
+              <img src="./src/assets/images/category-pants.png" alt="Men's cargo pants in a wet urban outdoor setting">
+              <span class="category-card__shade" aria-hidden="true"></span>
+              <span class="category-card__content">
+                <strong>Pants</strong>
+                <span>Cargo and utility fits | 5 styles</span>
+                <span class="category-card__button">Explore Pants</span>
+              </span>
+            </a>
+          </div>
+        </section>
+
+        <section class="section promise-grid" data-section="promise">
+          <div class="promise-grid__intro is-reveal">
+            <h2>Made for weather.<br>Built for daily wear.</h2>
+            <p class="utility-label">The Nordline Standard</p>
+          </div>
+
+          <article class="promise-tile promise-tile--stone is-reveal">
+            <p class="utility-label">1/3</p>
+            <h3>Weather Ready Shells</h3>
+            <p>Dense face fabrics, sealed seams, and easy layering cuts keep the silhouette sharp in rain and wind.</p>
+          </article>
+
+          <article class="promise-tile promise-tile--light is-reveal">
+            <p class="utility-label">2/3</p>
+            <h3>Heavyweight Comfort</h3>
+            <p>Brushed fleece, structured cotton, and soft interior finishes make cold mornings feel less demanding.</p>
+          </article>
+
+          <article class="promise-tile promise-tile--dark is-reveal">
+            <p class="utility-label">3/3</p>
+            <h3>Easy First Returns</h3>
+            <p>Try the fit at home. Exchange sizes or return your first order without friction.</p>
+          </article>
+        </section>
+
+        <section class="section products" data-section="products" aria-labelledby="popular-title">
+          <div class="section-heading section-heading--dark">
+            <h2 id="popular-title">Popular Choices</h2>
+            <p class="utility-label">Field Tested Layers</p>
+          </div>
+
+          <div class="product-carousel">
+            <div class="product-track" data-product-track aria-live="polite"></div>
+            <button class="carousel-button carousel-button--prev" type="button" aria-label="Previous products" data-carousel-prev>
+              <span aria-hidden="true">&lt;</span>
+            </button>
+            <button class="carousel-button carousel-button--next" type="button" aria-label="Next products" data-carousel-next>
+              <span aria-hidden="true">&gt;</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="section promo" data-section="promo">
+          <div class="promo__copy is-reveal">
+            <h2>Layer More.<br>Pay Less</h2>
+            <p>
+              Build a cold-weather kit in one order. Add any jacket, fleece, and pant to unlock
+              a bundled field discount.
+            </p>
+            <div class="promo__offer">
+              <h3>Take 20% off $250</h3>
+              <p class="utility-label">Code: FIELD20 / Ends 10.04.35</p>
+              <a class="button button--dark" href="#shop">Claim Reward</a>
+            </div>
+          </div>
+
+          <div class="promo__media is-reveal">
+            <img src="./src/assets/images/hero-menswear.png" alt="Man wearing black technical menswear in a foggy outdoor setting" data-parallax="0.08" data-parallax-base="scale(1.04)">
+          </div>
+        </section>
+
+        <section class="section technical" data-section="technical" aria-labelledby="technical-title">
+          <div class="technical__header">
+            <h2 id="technical-title">Built to Outlast</h2>
+            <p class="utility-label">Storm Shell Jacket</p>
+          </div>
+
+          <div class="technical__body">
+            <div class="technical__specs technical__specs--left">
+              <article class="spec-card is-reveal" data-sequence-item>
+                <p class="utility-label">Fabric</p>
+                <h3>3L Ripstop Shell</h3>
+                <p>Dense woven face with a quiet matte finish and abrasion-ready hand feel.</p>
+              </article>
+
+              <article class="spec-card is-reveal" data-sequence-item>
+                <p class="utility-label">Water Resistance</p>
+                <h3>10,000mm</h3>
+                <p>Built for steady rain, wet commutes, and shoulder-season travel.</p>
+              </article>
+
+              <article class="spec-card is-reveal" data-sequence-item>
+                <p class="utility-label">Fit</p>
+                <h3>Layered Regular</h3>
+                <p>Room for fleece underneath without collapsing the jacket shape.</p>
+              </article>
+            </div>
+
+            <div class="technical__product is-reveal">
+              <img src="./src/assets/images/products/storm-shell-jacket.png" alt="Storm Shell Jacket product front view" data-parallax="-0.05">
+            </div>
+
+            <div class="technical__specs technical__specs--right">
+              <article class="spec-card spec-card--right is-reveal" data-sequence-item>
+                <p class="utility-label">Season</p>
+                <h3>Fall / Winter</h3>
+                <p>Made for cold wind, changing weather, and daily use.</p>
+              </article>
+
+              <article class="spec-card spec-card--right is-reveal" data-sequence-item>
+                <p class="utility-label">Weight</p>
+                <h3>680g</h3>
+                <p>Substantial enough for protection, light enough for all-day wear.</p>
+              </article>
+
+              <article class="spec-card spec-card--right is-reveal" data-sequence-item>
+                <p class="utility-label">Care</p>
+                <h3>Machine Wash</h3>
+                <p>Low-maintenance construction designed for repeated use.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section proof" id="story" data-section="proof" aria-labelledby="proof-title">
+          <div class="proof__press">
+            <div class="proof__label is-reveal">
+              <h2>Field Tested<br>by Editors</h2>
+              <p class="utility-label">In The Press</p>
+            </div>
+
+            <div class="proof__logos is-reveal" aria-label="Featured publications">
+              <span>H2O</span>
+              <span>North Journal</span>
+              <span>Field Form</span>
+              <span>RCR</span>
+            </div>
+          </div>
+
+          <div class="proof__story">
+            <div class="proof__image is-reveal">
+              <img src="./src/assets/images/category-jackets.png" alt="Man wearing a technical jacket in a rainy forest">
+            </div>
+
+            <div class="proof__intro is-reveal">
+              <h2 id="proof-title">Voices From the Street</h2>
+              <p class="utility-label">Verified Field Notes</p>
+            </div>
+
+            <aside class="testimonial is-reveal" aria-live="polite">
+              <blockquote data-testimonial-quote>
+                "The shell handled a full week of wet commutes without looking like technical gear at the office."
+              </blockquote>
+              <p class="utility-label" data-testimonial-author>Marcus V. / Creative Director</p>
+
+              <div class="testimonial__controls">
+                <button type="button" aria-label="Previous testimonial" data-testimonial-prev>&lt;</button>
+                <button type="button" aria-label="Next testimonial" data-testimonial-next>&gt;</button>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section newsletter" id="contact" data-section="newsletter" aria-labelledby="newsletter-title">
+          <div class="section-heading">
+            <h2 id="newsletter-title">Join The Field List</h2>
+            <p class="utility-label">Subscribe To Our Newsletter</p>
+          </div>
+
+          <div class="newsletter__body">
+            <div class="newsletter__benefits is-reveal">
+              <div class="benefit-row">
+                <span class="benefit-icon benefit-icon--tag" aria-hidden="true"></span>
+                <strong>10% Off</strong>
+                <span>First field order</span>
+              </div>
+              <div class="benefit-row">
+                <span class="benefit-icon benefit-icon--box" aria-hidden="true"></span>
+                <strong>Early Access</strong>
+                <span>See new drops first</span>
+              </div>
+              <div class="benefit-row">
+                <span class="benefit-icon benefit-icon--mail" aria-hidden="true"></span>
+                <strong>No Spam</strong>
+                <span>Only useful release notes</span>
+              </div>
+            </div>
+
+            <form class="newsletter__form is-reveal" data-newsletter-form>
+              <label for="newsletter-email" class="utility-label">Email *</label>
+              <input id="newsletter-email" type="email" name="email" autocomplete="email" required>
+
+              <label class="newsletter__check">
+                <input type="checkbox" required>
+                <span>Subscribe me to your newsletter *</span>
+              </label>
+
+              <button class="button button--light" type="submit">Submit</button>
+              <p class="newsletter__message" data-newsletter-message role="status"></p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-wordmark">NORDLINE</div>
+        <div class="footer-links">
+          <div>
+            <h2 class="utility-label">Shop</h2>
+            <a href="#shop">Outerwear</a>
+            <a href="#layers">Layers</a>
+            <a href="#pants">Pants</a>
+          </div>
+          <div>
+            <h2 class="utility-label">Legal</h2>
+            <a href="#returns">Returns</a>
+            <a href="#shipping">Shipping</a>
+            <a href="#privacy">Privacy</a>
+          </div>
+          <div>
+            <h2 class="utility-label">Social</h2>
+            <a href="#instagram">Instagram</a>
+            <a href="#tiktok">TikTok</a>
+            <a href="#youtube">YouTube</a>
+          </div>
+          <div>
+            <h2 class="utility-label">Contact</h2>
+            <a href="mailto:studio@nordline.example">studio@nordline.example</a>
+            <a href="#contact">Newsletter</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="./src/data/products.js"></script>
+    <script src="./src/scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+@keyframes marquee-x {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.is-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 700ms var(--ease-out),
+    transform 700ms var(--ease-out);
+}
+
+.is-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero__content .is-reveal:nth-child(2) {
+  transition-delay: 80ms;
+}
+
+.hero__content .is-reveal:nth-child(3) {
+  transition-delay: 160ms;
+}
+
+.hero__content .is-reveal:nth-child(4) {
+  transition-delay: 240ms;
+}
+
+.category-grid .is-reveal:nth-child(2) {
+  transition-delay: 100ms;
+}
+
+.category-grid .is-reveal:nth-child(3) {
+  transition-delay: 200ms;
+}
+
+.promise-grid .is-reveal:nth-child(2),
+.product-track .is-reveal:nth-child(2) {
+  transition-delay: 100ms;
+}
+
+.promise-grid .is-reveal:nth-child(3),
+.product-track .is-reveal:nth-child(3) {
+  transition-delay: 180ms;
+}
+
+.promise-grid .is-reveal:nth-child(4),
+.product-track .is-reveal:nth-child(4) {
+  transition-delay: 260ms;
+}
+
+.technical__specs .is-reveal:nth-child(2) {
+  transition-delay: 100ms;
+}
+
+.technical__specs .is-reveal:nth-child(3) {
+  transition-delay: 180ms;
+}
